@@ -1,0 +1,146 @@
+[
+    {
+      "Grand Prix": "Australian Grand Prix",
+      "Circuit": "Albert Park Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Australia/_503xAUTO_crop_center-center_none/f1_2024_aus_outline.png?v=1708703549",
+      "country_code": "AU"
+    },
+    {
+      "Grand Prix": "Chinese Grand Prix",
+      "Circuit": "Shanghai International Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/China/_503xAUTO_crop_center-center_none/f1_2024_chn_outline.png?v=1708703688",
+      "country_code": "CN"
+    },
+    {
+      "Grand Prix": "Japanese Grand Prix",
+      "Circuit": "Suzuka Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Japan/_503xAUTO_crop_center-center_none/f1_2024_jap_outline.png?v=1708703688",
+      "country_code": "JP"
+    },
+    {
+      "Grand Prix": "Bahrain Grand Prix",
+      "Circuit": "Bahrain International Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Bahrain/_503xAUTO_crop_center-center_none/f1_2024_bhr_outline.png?v=1708703548",
+      "country_code": "BH"
+    },
+    {
+      "Grand Prix": "Saudi Arabian Grand Prix",
+      "Circuit": "Jeddah Corniche Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Saudi-Arabia/_503xAUTO_crop_center-center_none/f1_2024_sau_outline.png?v=1708703549",
+      "country_code": "SA"
+    },
+    {
+      "Grand Prix": "Miami Grand Prix",
+      "Circuit": "Miami International Autodrome",
+      "image": "https://cdn.racingnews365.com/Circuits/Miami/_503xAUTO_crop_center-center_none/f1_2024_mia_outline.png?v=1708703688",
+      "country_code": "US"
+    },
+    {
+      "Grand Prix": "Emilia Romagna Grand Prix",
+      "Circuit": "Imola Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Imola/_503xAUTO_crop_center-center_none/f1_2024_ero_outline.png?v=1708704457",
+      "country_code": "IT"
+    },
+    {
+      "Grand Prix": "Monaco Grand Prix",
+      "Circuit": "Circuit de Monaco",
+      "image": "https://cdn.racingnews365.com/Circuits/Monaco/_503xAUTO_crop_center-center_none/f1_2024_mco_outline.png?v=1708704457",
+      "country_code": "MC"
+    },
+    {
+      "Grand Prix": "Spanish Grand Prix",
+      "Circuit": "Circuit de Barcelona-Catalunya",
+      "image": "https://cdn.racingnews365.com/Circuits/Spain/_503xAUTO_crop_center-center_none/f1_2024_spn_outline.png?v=1708704458",
+      "country_code": "ES"
+    },
+    {
+      "Grand Prix": "Canadian Grand Prix",
+      "Circuit": "Circuit Gilles Villeneuve",
+      "image": "https://cdn.racingnews365.com/Circuits/Canada/_503xAUTO_crop_center-center_none/f1_2024_can_outline.png?v=1708704457",
+      "country_code": "CA"
+    },
+    {
+      "Grand Prix": "Austrian Grand Prix",
+      "Circuit": "Red Bull Ring",
+      "image": "https://cdn.racingnews365.com/Circuits/Austria/_503xAUTO_crop_center-center_none/f1_2024_aut_outline.png?v=1708704458",
+      "country_code": "AT"
+    },
+    {
+      "Grand Prix": "British Grand Prix",
+      "Circuit": "Silverstone Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Great-Britain/_503xAUTO_crop_center-center_none/f1_2024_gbr_outline.png?v=1708704458",
+      "country_code": "GB"
+    },
+    {
+      "Grand Prix": "Belgian Grand Prix",
+      "Circuit": "Circuit de Spa-Francorchamps",
+      "image": "https://cdn.racingnews365.com/Circuits/Belgium/_503xAUTO_crop_center-center_none/f1_2024_bel_outline.png?v=1708704458",
+      "country_code": "BE"
+    },
+    {
+      "Grand Prix": "Hungarian Grand Prix",
+      "Circuit": "Hungaroring",
+      "image": "https://cdn.racingnews365.com/Circuits/Hungary/_503xAUTO_crop_center-center_none/f1_2024_hun_outline.png?v=1708704458",
+      "country_code": "HU"
+    },
+    {
+      "Grand Prix": "Dutch Grand Prix",
+      "Circuit": "Circuit Zandvoort",
+      "image": "https://cdn.racingnews365.com/Circuits/The-Netherlands/_503xAUTO_crop_center-center_none/f1_2024_nld_outline.png?v=1708704459",
+      "country_code": "NL"
+    },
+    {
+      "Grand Prix": "Italian Grand Prix",
+      "Circuit": "Monza Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Italy/_503xAUTO_crop_center-center_none/f1_2024_ita_outline.png?v=1708704459",
+      "country_code": "IT"
+    },
+    {
+      "Grand Prix": "Azerbaijan Grand Prix",
+      "Circuit": "Baku City Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Azerbaijan/_503xAUTO_crop_center-center_none/f1_2024_aze_outline.png?v=1708704459",
+      "country_code": "AZ"
+    },
+    {
+      "Grand Prix": "Singapore Grand Prix",
+      "Circuit": "Marina Bay Street Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Singapore/_503xAUTO_crop_center-center_none/f1_2024_sgp_outline.png?v=1708704459",
+      "country_code": "SG"
+    },
+    {
+      "Grand Prix": "United States Grand Prix",
+      "Circuit": "Circuit of the Americas",
+      "image": "https://cdn.racingnews365.com/Circuits/United-States/_503xAUTO_crop_center-center_none/f1_2024_usa_outline.png?v=1708704579",
+      "country_code": "US"
+    },
+    {
+      "Grand Prix": "Mexico City Grand Prix",
+      "Circuit": "Autódromo Hermanos Rodríguez",
+      "image": "https://cdn.racingnews365.com/Circuits/Mexico/_503xAUTO_crop_center-center_none/f1_2024_mex_outline.png?v=1708704579",
+      "country_code": "MX"
+    },
+    {
+      "Grand Prix": "São Paulo Grand Prix",
+      "Circuit": "Interlagos Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Brazil/_503xAUTO_crop_center-center_none/f1_2024_bra_outline.png?v=1708705480",
+      "country_code": "BR"
+    },
+    {
+      "Grand Prix": "Las Vegas Grand Prix",
+      "Circuit": "Las Vegas Strip Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Las-Vegas/_503xAUTO_crop_center-center_none/f1_2024_lve_outline.png?v=1708705481",
+      "country_code": "US"
+    },
+    {
+      "Grand Prix": "Qatar Grand Prix",
+      "Circuit": "Lusail International Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Qatar/_503xAUTO_crop_center-center_none/f1_2024_qat_outline.png?v=1708705481",
+      "country_code": "QA"
+    },
+    {
+      "Grand Prix": "Abu Dhabi Grand Prix",
+      "Circuit": "Yas Marina Circuit",
+      "image": "https://cdn.racingnews365.com/Circuits/Abu-Dhabi/_503xAUTO_crop_center-center_none/f1_2024_abu_outline.png?v=1708705548",
+      "country_code": "AE"
+    }
+  ]
