@@ -309,10 +309,12 @@ export default function Home() {
 
   if (appState === 'leaderboard') {
     return (
-      <div className="min-h-screen flex items-center justify-center py-8">
-        <Leaderboard
-          onBack={() => setAppState('start')}
-        />
+      <div className="min-h-screen flex flex-col">
+        <div className="flex-1 flex items-start justify-center py-4 md:py-8">
+          <Leaderboard
+            onBack={() => setAppState('start')}
+          />
+        </div>
       </div>
     );
   }
